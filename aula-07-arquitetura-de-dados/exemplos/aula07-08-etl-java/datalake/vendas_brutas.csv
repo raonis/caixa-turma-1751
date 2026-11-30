@@ -1,0 +1,4 @@
+id_pedido,cliente,produto,valor,data,status
+1.0,Maria Silva,Camiseta Azul,79.99,2023-01-02 00:00:00,Pago
+2.0,Jõao Souza,Calça Jeans,NULL,2023-01-02 00:00:00,NULL
+3.0,Ana Costa,Camiseta Azul,79.9,2023-01-03 00:00:00,Pago
